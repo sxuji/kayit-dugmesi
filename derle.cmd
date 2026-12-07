@@ -1,0 +1,1 @@
+@cd /d "%~dp0" && C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /codepage:65001 /optimize+ /target:winexe /out:"Kayit Dugmesi.exe" /win32icon:app.ico /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Core.dll KayitDugmesi.cs
